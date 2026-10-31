@@ -1,0 +1,4 @@
+interface:
+  display_name: "有效主张写作"
+  short_description: "识别正确却空泛的肯定和否定，用具体判断、证据与推理推进论述"
+  default_prompt: "请使用 $effective-claims-writing 修改这段文字，写清具体主张及其依据；缺少证据时标明待验证判断。"
