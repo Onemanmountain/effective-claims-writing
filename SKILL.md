@@ -1,7 +1,7 @@
 ---
 name: effective-claims-writing
 description: 帮助中文或英文论述形成具体、有区分度、有依据的有效主张。用于起草、诊断和改写论文、项目申请、技术分析、评论中“正确但空泛”、无效肯定、无效否定、过度防御、事实堆砌却推不出观点的段落；用户要求“有效主张写作”“把判断写实”“少说正确的废话”时使用。纯校对、翻译或格式整理不主动升级为论证重构。
-license: MIT
+license: LicenseRef-MITNC-1.1
 metadata:
   version: "1.0.0"
 ---
