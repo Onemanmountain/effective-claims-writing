@@ -1,6 +1,6 @@
 # 有效主张写作 · Effective Claims Writing
 
-[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 把“正确却空泛”的文字改成有对象、有依据、能推进理解的主张。
 
@@ -66,4 +66,4 @@ $effective-claims-writing 请修改下面这段文字：写清作者的具体判
 
 融合了 Kiterlin 的 `anti-defensive-writing`、Rimagination 的 `good-story`、blader 的 `humanizer`，以及用户提供的梁漱溟文章所启发的问题意识。详见[来源与设计取舍](references/sources.md)。本项目是独立整理的技能，不代表上游作者审阅或背书。
 
-本仓库的原创内容使用 [MIT + No Capture License (MITNC-1.1)](LICENSE)（`LicenseRef-MITNC-1.1`，源码可用许可）；上游 MIT 声明见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。链接文章的权利归原权利人，本仓库未收录全文，也未将文章纳入本仓库许可。
+本仓库的原创内容使用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)（`LicenseRef-MITNC-1.0`，源码可用许可）；上游 MIT 声明见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。链接文章的权利归原权利人，本仓库未收录全文，也未将文章纳入本仓库许可。
